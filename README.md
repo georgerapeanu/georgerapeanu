@@ -13,13 +13,13 @@ Some of the projects I am most proud of are:
 * <a href="https://github.com/georgerapeanu/c-sources"> c++ sources </a> - this is a repository containing almost all my work for competitive programming
 
 ## Advent of code archive
-* <a href="https://github.com/georgerapeanu/adventofcode2026"> 2026 </a>.
-* <a href="https://github.com/georgerapeanu/adventofcode2025"> 2025 </a>.
-* <a href="https://github.com/georgerapeanu/adventofcode2023"> 2023 </a>.
-* <a href="https://github.com/georgerapeanu/adventofcode2022"> 2022 </a>.
-* <a href="https://github.com/georgerapeanu/adventofcode2021"> 2021 </a>.
-* <a href="https://github.com/georgerapeanu/adventofcode2020"> 2020 </a>.
-* <a href="https://github.com/georgerapeanu/adventofcode2019"> 2019 </a>.
+* <a href="https://github.com/georgerapeanu/adventofcode2026"> 2026 </a>
+* <a href="https://github.com/georgerapeanu/adventofcode2025"> 2025 </a>
+* <a href="https://github.com/georgerapeanu/adventofcode2023"> 2023 </a>
+* <a href="https://github.com/georgerapeanu/adventofcode2022"> 2022 </a>
+* <a href="https://github.com/georgerapeanu/adventofcode2021"> 2021 </a>
+* <a href="https://github.com/georgerapeanu/adventofcode2020"> 2020 </a>
+* <a href="https://github.com/georgerapeanu/adventofcode2019"> 2019 </a>
 <!--
 **georgerapeanu/georgerapeanu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
