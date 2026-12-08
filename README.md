@@ -13,6 +13,7 @@ Some of the projects I am most proud of are:
 * <a href="https://github.com/georgerapeanu/c-sources"> c++ sources </a> - this is a repository containing almost all my work for competitive programming
 
 ## Advent of code archive
+* <a href="https://github.com/georgerapeanu/adventofcode2026"> 2025 </a>.
 * <a href="https://github.com/georgerapeanu/adventofcode2025"> 2025 </a>.
 * <a href="https://github.com/georgerapeanu/adventofcode2023"> 2023 </a>.
 * <a href="https://github.com/georgerapeanu/adventofcode2022"> 2022 </a>.
